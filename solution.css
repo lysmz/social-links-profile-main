@@ -66,6 +66,13 @@ blockquote {
     }
 }
 
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation : none !important;
+    }
+}
+
 img {
     border-radius: 100%;
     aspect-ratio: 1/1;
@@ -73,7 +80,7 @@ img {
 }
 
 h1 {
-    margin-bottom: 0.5rem;
+    margin-block-end: 0.5rem;
 }
 
 small {
